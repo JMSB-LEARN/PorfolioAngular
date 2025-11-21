@@ -1,12 +1,10 @@
 :host {
-    display: block;
-    padding: 0.5em;
     position: sticky;
     top: 0;
-    background-color: lightgray;
+    background-color: #1a0a3c;
+    padding: 20px;
     text-align: center;
     box-shadow: 0em 0.5em 0em rgba(211, 211, 211, 0.7);
-    margin-bottom: 1em;
 }
 
 :host>nav {
@@ -18,13 +16,14 @@
 }
 
 :host>nav>a {
+    color: #b48df5;
     text-decoration: none;
-    border: 0.1em solid darkgreen;
     border-radius: 0.3em;
     font-weight: bold;
-    padding: 0.2em 1em;
     font-size: 1.3rem;
-    background-color: purple;
-    color: azure;
     text-shadow: 0em 0em 0.1em rgb(0, 0, 0);
+}
+
+nav a:hover {
+  color: #f5b8ff;
 }

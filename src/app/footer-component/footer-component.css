@@ -3,10 +3,11 @@
     left: 0;
     bottom: 0;
     width: 100%;
-    background-color: rgb(71, 16, 71);
-    color: white;
+  background-color: #1a0a3c;
+
+  color: #b48df5;
     text-align: center;
-    box-shadow: 0em -0.5em 0em rgba(128, 0, 128, 0.7);
+  padding: 15px;
 }
 
 p {
