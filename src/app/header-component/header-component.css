@@ -1,0 +1,32 @@
+:host {
+    display: block;
+    padding: 0.5em;
+    position: absolute;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background-color: lightgray;
+    text-align: center;
+    box-shadow: 0em 0.5em 0em rgba(211, 211, 211, 0.7);
+;
+}
+
+:host>nav {
+    width: 65vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+}
+
+:host>nav>a {
+    text-decoration: none;
+    border: 0.1em solid darkgreen;
+    border-radius: 0.3em;
+    font-weight: bold;
+    padding: 0.2em 1em;
+    font-size: 2rem;
+    background-color: purple;
+    color: azure;
+    text-shadow: 0em 0em 0.1em rgb(0, 0, 0);
+}

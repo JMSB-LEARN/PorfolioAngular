@@ -1,0 +1,16 @@
+:host {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(71, 16, 71);
+    color: white;
+    text-align: center;
+    box-shadow: 0em -0.5em 0em rgba(128, 0, 128, 0.7);
+}
+
+p {
+    text-align: center;
+    font-size: 2rem;
+    margin: 0.5em;
+}

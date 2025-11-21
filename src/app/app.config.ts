@@ -1,12 +1,15 @@
-import { ApplicationConfig, provideBrowserGlobalErrorListeners, provideZoneChangeDetection } from '@angular/core';
-import { provideRouter } from '@angular/router';
+import { Component, signal } from '@angular/core';
+import { RouterOutlet, RouterModule } from '@angular/router';
+import { HeaderComponent } from "./header-component/header-component";
+import { FooterComponent } from "./footer-component/footer-component";
 
-import { routes } from './app.routes';
-
-export const appConfig: ApplicationConfig = {
-  providers: [
-    provideBrowserGlobalErrorListeners(),
-    provideZoneChangeDetection({ eventCoalescing: true }),
-    provideRouter(routes)
-  ]
-};
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [RouterModule, RouterOutlet, HeaderComponent, FooterComponent],
+  templateUrl: './app.html',
+  styleUrls: ['./app.css']
+})
+export class App {
+  protected readonly title = signal('PorfolioAngular');
+}

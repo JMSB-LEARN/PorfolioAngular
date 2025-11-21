@@ -1,0 +1,5 @@
+router-outlet {
+    margin-top: 3em;
+  display: block;
+  padding: 16px;
+}
