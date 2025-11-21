@@ -1,0 +1,9 @@
+p{margin: 0em;}
+body {
+    margin: 0;
+}
+.PageContainer {
+    max-width: 70vw;
+    margin: 0 auto;
+    padding: 1em;
+}
